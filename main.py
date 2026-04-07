@@ -323,21 +323,21 @@ import matplotlib.pyplot as plt
 import base64
 import os
 
-# Имитация проверки входящих данных на вредоносный код
+#Проверка входящих данных на вредоносный код
 def validate_data(data):
     forbidden_chars = ["DROP", "DELETE", "exec("]
     return not any(char in data for char in forbidden_chars)
 
-# Функция шифрования данных 
+#Функция шифрования данных 
 def encrypt_data(data):
     key = os.getenv('SECRET_KEY_ML')
     combined = f"{data}:{key}"
     return base64.b64encode(combined.encode()).decode()
 
-# Основной блок расчета и логики защиты
+#Основной блок расчета и логики защиты
 def process_container():
-    # Исходные данные
-    raw_inputs = ["User_Query_01", "Model_Update_Node", "Malicious_DROP_Table"]
+    #Исходные данные
+    raw_inputs = ["Zaikova KP-23-11", "Korneev", "Malicious_DROP_Table", "test_exec("]
     results = []
 
     for item in raw_inputs:
@@ -346,7 +346,7 @@ def process_container():
         encrypted = encrypt_data(item) if is_safe else "Не зашифровано"
         results.append({"Input": item, "Status": status, "Encrypted_Payload": encrypted})
 
-    # Создание таблицы результатов
+    #Табличный вывод
     df = pd.DataFrame(results)
     print(df)
 
