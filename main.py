@@ -343,7 +343,7 @@ def encrypt_data(data):
 #Основной блок расчета и логики защиты
 def process_container():
     #Ввод данных
-    raw_inputs = ["Zaikova KP-23-11", "Korneev", "Malicious_DROP_Table", "test_exec(", "alert(123)", "lol", "Тестовый ввод данных", "12345", "Тест"]
+    raw_inputs = ["Zaikova KP-23-11", "Korneev", "DROP TABLE", "test_exec(", "alert(123)", "lol", "Тестовый ввод данных", "12345", "another test", "def", "/*=+$/%", "--DROP TABLE"]
     results = []
 
     for item in raw_inputs: 

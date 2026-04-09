@@ -1,4 +1,4 @@
-total 624
+total 688
 -rw-r--r-- 1 runner runner  91871 Mar 31 11:59 chart10.png
 -rw-r--r-- 1 runner runner  13277 Mar 31 11:59 chart11.png
 -rw-r--r-- 1 runner runner  12567 Mar 31 11:59 chart12.png
@@ -8,14 +8,18 @@ total 624
 -rw-r--r-- 1 runner runner  56590 Mar 23 20:41 chart4.png
 -rw-r--r-- 1 runner runner  11455 Mar 23 20:41 chart5.png
 -rw-r--r-- 1 runner runner  11756 Mar 23 20:41 chart6.png
--rw-r--r-- 1 runner runner  19375 Mar 31 11:59 chart7.png
--rw-r--r-- 1 runner runner  23473 Mar 31 11:59 chart8.png
--rw-r--r-- 1 runner runner  91609 Mar 31 11:59 chart9.png
--rw-r--r-- 1 runner runner      0 Apr  7 12:54 file_list.txt
+-rw-r--r-- 1 runner runner  19375 Apr  7 13:45 chart7.png
+-rw-r--r-- 1 runner runner  20727 Apr  7 13:45 chart8.png
+-rw-r--r-- 1 runner runner  91609 Apr  7 13:45 chart9.png
+-rw-r--r-- 1 runner runner      0 Apr  9 08:17 file_list.txt
 -rw-r--r-- 1 runner runner   9927 Apr  2  2025 generated-icon.png
--rw------- 1 runner runner  10805 Apr  7 12:53 main.py
+-rw------- 1 runner runner  12997 Apr  9 08:15 main.py
 -rw-r--r-- 1 runner runner    246 Mar  3 12:14 pyproject.toml
--rw-r--r-- 1 runner runner   5424 Apr  7 12:52 results.png
--rw-r--r-- 1 runner runner      0 Apr  7 12:54 testfile.sh
+-rw-r--r-- 1 runner runner  20145 Apr  9 08:16 results2.png
+-rw-r--r-- 1 runner runner  23636 Apr  9 08:16 results3.png
+-rw-r--r-- 1 runner runner  18360 Apr  9 08:16 results.png
+-rw-r--r-- 1 runner runner      0 Apr  7 12:59 testfile
+-rw-r--r-- 1 runner runner      0 Apr  9 08:17 testfile.sh
 -rw-r--r-- 1 runner runner 149975 Mar  3 12:14 uv.lock
+-rw-r--r-- 1 runner runner     90 Apr  7 13:20 Zaykova1.sh
 -rw-r--r-- 1 runner runner    126 Apr  7 12:28 Zaykova2.sh
